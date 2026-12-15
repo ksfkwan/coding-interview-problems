@@ -1,0 +1,39 @@
+/**
+ * It returns the index of 'target' in a sorted array,
+ * or the index where it would be inserted to keep the array sorted.
+ *
+ * It assumes 'nums' is sorted in ascending order, ideally with distinct values.
+ *
+ * With duplicates, it returns the first match it finds,
+ * but not necessarily the leftmost occurrence.
+ *
+ * The time complexity is O(log n) because each loop halves the search range.
+ *
+ * @param {number[]} nums
+ * @param {number} target
+ * @returns {number}
+ */
+function searchInsert(nums, target) {
+  let start = 0;
+  let end = nums.length - 1;
+
+  while (start <= end) {
+    const middle = Math.floor((start + end) / 2);
+    if (target > nums[middle]) {
+      start = middle + 1;
+    } else if (target < nums[middle]) {
+      end = middle - 1;
+    } else {
+      return middle;
+    }
+  }
+
+  return start;
+}
+
+// Test cases
+console.log(searchInsert([1, 3, 5, 6], 5)); // 2
+console.log(searchInsert([1, 3, 5, 6], 2)); // 1
+console.log(searchInsert([1, 3, 5, 6], 7)); // 4
+console.log(searchInsert([1, 3, 5, 6], 0)); // 0
+console.log(searchInsert([1, 3, 5, 6], 3)); // 1
