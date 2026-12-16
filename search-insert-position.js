@@ -7,7 +7,14 @@
  * With duplicates, it returns the first match it finds,
  * but not necessarily the leftmost occurrence.
  *
+ * At the start of each loop, every value before 'start' is less than 'target'
+ * and every value after 'end' is greater than 'target',
+ * so the answer is between 'start' and 'end' plus one.
+ * This is also true at the beginning because nothing is outside the range yet.
+ *
  * The time complexity is O(log n) because each loop halves the search range.
+ *
+ * The space complexity is O(1) because it uses a fixed number of variables.
  *
  * @param {number[]} nums
  * @param {number} target
