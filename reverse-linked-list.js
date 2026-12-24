@@ -20,6 +20,7 @@ class ListNode {
  * Use let or const when declaring a new variable, but properties do not require these.
  * Classes do not take parameters directly (as constructors do), while inheriance is supported through extends.
  * An object becoming unreachable makes it eleible for garbage collection, but it does not mean its memory had already been reclaimed.
+ * The space complexity is O(1) because it does not create new nodes.
  */
 
 class Solution {
