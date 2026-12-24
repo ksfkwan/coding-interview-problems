@@ -15,10 +15,15 @@ class ListNode {
  * Listing a parameter in its function signiture is its declaration when the function is called.
  * With let and const, you cannot declare the same variable twice in the same scope. However, they do allow shadowing.
  * As linked lists are objects, previous = current takes the reference to the object, rather than creating a new one.
+ * Each iteration gets a fresh next which is never reassinged.
+ * Both JavaScript and Python conventionally use PascalCase for class names.
+ * Use let or const when declaring a new variable, but properties do not require these.
+ * Classes do not take parameters directly (as constructors do), while inheriance is supported through extends.
+ * An object becoming unreachable makes it eleible for garbage collection, but it does not mean its memory had already been reclaimed.
  */
 
 class Solution {
-  /** The function reverses a singly linked list in place, or returns null if the input is empty.
+  /** The function reverses a singly linked list in place, or returns null if the input is empty. (Previous is updated before current.)
    * 
    * @param {ListNode|null} head
    * @return {ListNode|null}
