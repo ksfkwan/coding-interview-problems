@@ -21,6 +21,7 @@ class ListNode {
  * Classes do not take parameters directly (as constructors do), while inheriance is supported through extends.
  * An object becoming unreachable makes it eleible for garbage collection, but it does not mean its memory had already been reclaimed.
  * The space complexity is O(1) because it does not create new nodes.
+ * The time complexity is O(n) because each node is visited once.
  */
 
 class Solution {
