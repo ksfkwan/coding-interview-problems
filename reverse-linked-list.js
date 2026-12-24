@@ -1,0 +1,53 @@
+class ListNode {
+  constructor(value = 0, next = null) {
+    this.value = value;
+    this.next = next;
+  }
+}
+
+/**
+ * Only null is stricly equal to null.
+ * Unlike ordinary variables, this is assigned automatically depending on how the function is called.
+ * So it should neither be declared nor reasssigned, as either attempt results in a syntax error, though its properties can be modified.
+ * NaN is the only primitive that is not strictly equal to itself (as Infinity === Infinity). This is because NaN is not a number (and indeterminate), and therefore cannot be compared to any other value, including itself.
+ * Whether primitives are shared or copied in memory should not matter since they are imutable and (cannot be modified).
+ * Notice that head is never reassigned, and it does not necessarily points to the returned value of the function, though it does when the input is a single node.
+ * Listing a parameter in its function signiture is its declaration when the function is called.
+ * With let and const, you cannot declare the same variable twice in the same scope. However, they do allow shadowing.
+ * As linked lists are objects, previous = current takes the reference to the object, rather than creating a new one.
+ */
+
+class Solution {
+  /** The function reverses a singly linked list in place, or returns null if the input is empty.
+   * 
+   * @param {ListNode|null} head
+   * @return {ListNode|null}
+   */
+  reverseList(head) {
+    let previous = null;
+    let current = head;
+    while (current !== null) {
+      const next = current.next;
+      current.next = previous;
+      previous = current;
+      current = next;
+    }
+    return previous;
+  }
+}
+
+function toArray(head) {
+  const result = [];
+  while (head !== null) {
+    result.push(head.value);
+    head = head.next;
+  }
+  return result;
+}
+
+const solution = new Solution();
+{
+  const head = new ListNode(1, new ListNode(2, new ListNode(3, new ListNode(4, new ListNode(5)))));
+  const reversedHead = solution.reverseList(head);
+  console.log(toArray(reversedHead)); // [5, 4, 3, 2, 1]
+}
