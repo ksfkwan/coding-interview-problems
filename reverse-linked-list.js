@@ -6,20 +6,20 @@ class ListNode {
 }
 
 /**
- * Only null is stricly equal to null.
+ * Only null is strictly equal to null.
  * Unlike ordinary variables, this is assigned automatically depending on how the function is called.
- * So it should neither be declared nor reasssigned, as either attempt results in a syntax error, though its properties can be modified.
+ * So it should neither be declared nor reassigned, as either attempt results in a syntax error, though its properties can be modified.
  * NaN is the only primitive that is not strictly equal to itself (as Infinity === Infinity). This is because NaN is not a number (and indeterminate), and therefore cannot be compared to any other value, including itself.
- * Whether primitives are shared or copied in memory should not matter since they are imutable and (cannot be modified).
- * Notice that head is never reassigned, and it does not necessarily points to the returned value of the function, though it does when the input is a single node.
- * Listing a parameter in its function signiture is its declaration when the function is called.
+ * Whether primitives are shared or copied in memory should not matter since they are immutable and (cannot be modified).
+ * Notice that head is never reassigned, and it does not necessarily point to the returned value of the function, though it does when the input is a single node.
+ * Listing a parameter in its function signature is its declaration when the function is called.
  * With let and const, you cannot declare the same variable twice in the same scope. However, they do allow shadowing.
  * As linked lists are objects, previous = current takes the reference to the object, rather than creating a new one.
- * Each iteration gets a fresh next which is never reassinged.
+ * Each iteration gets a fresh next which is never reassigned.
  * Both JavaScript and Python conventionally use PascalCase for class names.
  * Use let or const when declaring a new variable, but properties do not require these.
- * Classes do not take parameters directly (as constructors do), while inheriance is supported through extends.
- * An object becoming unreachable makes it eleible for garbage collection, but it does not mean its memory had already been reclaimed.
+ * Classes do not take parameters directly (as constructors do), while inheritance is supported through extends.
+ * An object becoming unreachable makes it eligible for garbage collection, but it does not mean its memory had already been reclaimed.
  * The space complexity is O(1) because it does not create new nodes.
  * The time complexity is O(n) because each node is visited once.
  */
