@@ -20,7 +20,7 @@ class ListNode {
  * Use let or const when declaring a new variable, but properties do not require these.
  * Classes do not take parameters directly (as constructors do), while inheritance is supported through extends.
  * An object becoming unreachable makes it eligible for garbage collection, but it does not mean its memory had already been reclaimed.
- * The space complexity is O(1) because it does not create new nodes.
+ * The auxiliary space complexity is O(1) because it does not create new nodes.
  * The time complexity is O(n) because each node is visited once.
  */
 
@@ -47,7 +47,7 @@ class Solution {
  * The function converts a null-terminated linked list to an array.
  * It returns an empty array if the input is null.
  * 
- * The space complexity is O(n) because the output array stores one element per node.
+ * The auxiliary space complexity is O(n) because the output array stores one element per node.
  * The time complexity is O(n) because each node is visited once.
  * @param {ListNode|null} head - The head of the input linked list, or null if it is empty.
  * @returns {any[]}
