@@ -49,6 +49,7 @@ class Solution {
  * 
  * The auxiliary space complexity is O(n) because the output array stores one element per node.
  * The time complexity is O(n) because each node is visited once.
+ *
  * @param {ListNode|null} head - The head of the input linked list, or null if it is empty.
  * @returns {any[]}
  */
