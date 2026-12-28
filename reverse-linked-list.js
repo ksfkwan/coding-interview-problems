@@ -43,11 +43,21 @@ class Solution {
   }
 }
 
+/**
+ * The function converts a null-terminated linked list to an array.
+ * It returns an empty array if the input is null.
+ * 
+ * The space complexity is O(n) because the output array stores one element per node.
+ * The time complexity is O(n) because each node is visited once.
+ * @param {ListNode|null} head - The head of the input linked list, or null if it is empty.
+ * @returns {any[]}
+ */
 function toArray(head) {
   const result = [];
-  while (head !== null) {
-    result.push(head.value);
-    head = head.next;
+  let current = head;
+  while (current !== null) {
+    result.push(current.value);
+    current = current.next;
   }
   return result;
 }
