@@ -38,6 +38,8 @@ class Solution {
     while (current !== null) {
       const next = current.next;
       current.next = previous;
+
+      // Set up previous and current for the next iteration.
       previous = current;
       current = next;
     }
